@@ -2,12 +2,12 @@ import Reveal from './Reveal.jsx'
 
 const projects = [
   {
-    title: 'MERN To-Do Application',
+    title: 'MERN Ev-Service Application',
     description:
-      'A full stack task manager with user authentication and CRUD operations, built with MongoDB, Express, React and Node.js.',
+      'A responsive web application for electric vehicle servicing, built with React.js, Node.js, Express.js, and MongoDB, featuring interactive UI components and reusable, responsive layouts.',
     stack: ['React', 'Node.js', 'Express', 'MongoDB'],
-    repo: '#',
-    demo: '#',
+    repo: 'https://github.com/Kashish-Kumar-Angrish/EV-Service/tree/main/EvService',
+    demo: 'https://ev-service-lemon.vercel.app',
   },
   {
     title: 'Responsive Landing Page',

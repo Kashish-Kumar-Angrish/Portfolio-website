@@ -41,7 +41,7 @@ export default function Navbar() {
         </ul>
 
         <a
-          href="/resume.pdf"
+          href="/Kashish resume.pdf"
           download
           className="hidden md:inline-flex items-center gap-2 rounded-full border border-accent/60 px-4 py-2 text-xs font-mono uppercase tracking-widest text-accent hover:bg-accent hover:text-ink transition-colors"
         >
