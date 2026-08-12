@@ -73,7 +73,7 @@ export default function Hero() {
               View my work
             </a>
             <a
-              href="/resume.pdf"
+              href="/Kashish resume.pdf"
               download
               className="rounded-full border border-canvas/30 px-6 py-3 hover:border-accent hover:text-accent transition-colors"
             >

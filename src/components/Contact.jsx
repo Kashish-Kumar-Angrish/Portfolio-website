@@ -15,7 +15,7 @@ export default function Contact() {
           </p>
 
           <a
-            href="/resume.pdf"
+            href="/Kashish resume.pdf"
             download
             className="inline-flex items-center gap-2 rounded-full bg-accent text-ink font-medium px-6 py-3 hover:bg-accent-dark transition-colors"
           >
@@ -27,16 +27,16 @@ export default function Contact() {
           <div className="rounded-xl border border-white/10 bg-white/5 p-7 space-y-6">
             <div>
               <p className="font-mono text-[11px] uppercase tracking-widest text-canvas/40 mb-1">Email</p>
-              <a href="mailto:kashishkumar@example.com" className="hover:text-accent transition-colors">
-                kashishkumar@example.com
+              <a href="mailto:kashishkumarverma265@gmail.com" className="hover:text-accent transition-colors">
+                kashishkumarverma265@gmail.com
               </a>
-              <p className="text-xs text-canvas/40 mt-1">Replace with your real email address</p>
+              <p className="text-xs text-canvas/40 mt-1">real email address</p>
             </div>
 
             <div>
               <p className="font-mono text-[11px] uppercase tracking-widest text-canvas/40 mb-1">Phone</p>
-              <a href="tel:+910000000000" className="hover:text-accent transition-colors">
-                +91 00000 00000
+              <a href="tel:+917303782003" className="hover:text-accent transition-colors">
+                +91 73037 82003
               </a>
               <p className="text-xs text-canvas/40 mt-1">Replace with your real phone number</p>
             </div>
@@ -53,10 +53,10 @@ export default function Contact() {
             </div>
 
             <div className="flex gap-4 pt-2 font-mono text-xs uppercase tracking-widest">
-              <a href="#" className="hover:text-accent transition-colors">
+              <a href="https://github.com/Kashish-Kumar-Angrish" className="hover:text-accent transition-colors">
                 GitHub
               </a>
-              <a href="#" className="hover:text-accent transition-colors">
+              <a href="https://www.linkedin.com/in/kashish-kumar-verma-694607313?" className="hover:text-accent transition-colors">
                 LinkedIn
               </a>
             </div>
