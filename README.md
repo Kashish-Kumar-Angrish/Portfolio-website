@@ -2,7 +2,7 @@
 
 A responsive personal portfolio built with **React.js** and **Tailwind CSS**, showcasing
 skills, education, and projects for a fresher MERN stack developer role. Includes a
-downloadable resume (`public/resume.pdf`).
+downloadable resume (`public/Kashish_Kumar_Fresher_Resume.pdf`).
 
 ## Tech stack
 - HTML5, CSS3, JavaScript (ES6+)
@@ -30,7 +30,7 @@ to Vercel, Netlify, GitHub Pages, or any static host.
 
 ## Customize
 
-- **Resume**: replace `public/resume.pdf` with your own PDF (keep the same filename,
+- **Resume**: replace `public/Kashish_Kumar_Fresher_Resume.pdf` with your own PDF (keep the same filename,
   or update the `href` in `src/components/Navbar.jsx`, `Hero.jsx`, and `Contact.jsx`).
 - **Contact details**: edit email, phone, GitHub and LinkedIn links in
   `src/components/Contact.jsx`.
@@ -44,7 +44,7 @@ to Vercel, Netlify, GitHub Pages, or any static host.
 portfolio/
 ├─ public/
 │  ├─ favicon.svg
-│  └─ resume.pdf
+│  └─ Kashish_Kumar_Fresher_Resume.pdf
 ├─ src/
 │  ├─ components/
 │  │  ├─ Navbar.jsx

@@ -15,7 +15,7 @@ export default function Contact() {
           </p>
 
           <a
-            href="/Kashish resume.pdf"
+            href="/Kashish_Kumar_Fresher_Resume.pdf"
             download
             className="inline-flex items-center gap-2 rounded-full bg-accent text-ink font-medium px-6 py-3 hover:bg-accent-dark transition-colors"
           >
